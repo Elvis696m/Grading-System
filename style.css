@@ -1,0 +1,11 @@
+body{
+    background-color: black;
+    color: aquamarine;
+}
+#title{
+    text-decoration: underline;
+    color: aqua;
+}
+#submitBtn{
+    background-color:green ;
+}
